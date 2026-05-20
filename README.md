@@ -1,7 +1,8 @@
 # Modeling and Simulation of Onboard Dipole Antennas Operating at 2.4 GHz and 433 MHz
----
-**Date:** 2025-07-27
-**Author**: Mourelatos Dionysis
+
+**Date:** 27.07.2025
+
+**Author**: Dionysis Mourelatos
 
 ### Context
 
@@ -25,7 +26,6 @@ Antenna simulations provide insight into the performance of an antenna, helping 
 	- Smith Chart
 
 
-
 ### Free Space Dipole Radiation Pattern (For Reference)
 
 ![[Torus.png]]
@@ -34,9 +34,9 @@ In free space, a **half-wave dipole antenna** exhibits a characteristic torus-sh
 
 ### Dipole Antenna @ 2.4 GHz
 
-![[Pattern_Ghz.png]]
-![[S11_Ghz.png]]
-![[Smith_Ghz.png]]
+![Pattern](./Pattern_Ghz.png)
+![S11](./S11_Ghz.png)
+![Smith Chart](./Smith_Ghz.png)
 
 - **Frequency:** 2.4 GHz (λ≈12.5 cm)
 - **Pattern Shape:**
@@ -44,7 +44,7 @@ In free space, a **half-wave dipole antenna** exhibits a characteristic torus-sh
     - It shows clear **lobes** where the signal is strongest (red/orange).
     - There are deep **nulls** (blue/transparent areas) extending directly along the rocket's main axis and also behind the rocket body.
 - **Impact of Rocket Body:**
-    - The conductive rocket body acts as a **significant reflector and absorber**.
+    - The conductive rocket body acts as a **significant reflector and scatterer**.
     - The ideal torus shape is distorted and radiation is pushed away from the rocket body.
 - **Implications:**
     - **Directionality:** This antenna becomes **directional**. It radiates best broadside to the rocket.
@@ -53,9 +53,9 @@ In free space, a **half-wave dipole antenna** exhibits a characteristic torus-sh
 
 ### Dipole Antenna @ 433 MHz
 
-![[Pattern_Mhz.png]]
-![[S11_Mhz.png]]
-![[Smith_Mhz.png]]
+![Pattern](./Pattern_Mhz.png)
+![S11](./S11_Mhz.png)
+![Smith Chart](./Smith_Mhz.png)
 
 - **Frequency:** 433 MHz (λ≈69.2 cm)
 - **Pattern Shape:**
